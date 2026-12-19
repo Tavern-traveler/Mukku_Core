@@ -1,3 +1,5 @@
+[🇷🇺 Русский](README.md) | [🇬🇧 English](README.en.md)
+
 # Mukku Core
 
 **An open foundation for building personal AI assistants.**
