@@ -1,0 +1,13 @@
+memory.add	Добавление новой записи
+memory.get	Получение записи по ID
+memory.list	Просмотр списка записей
+memory.search	Поиск по содержимому
+memory.update	Изменение существующей записи
+memory.delete	Удаление записи
+memory.confirm	Подтверждение достоверности записи
+memory.reject	Отклонение записи
+memory.history	Просмотр истории изменений
+memory.duplicates	Поиск дублирующихся записей
+memory.link	Создание связи между записями
+memory.unlink	Удаление связи
+memory.getRelations	Получение связей записи

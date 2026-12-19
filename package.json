@@ -1,0 +1,14 @@
+{
+  "name": "mukku-core",
+  "version": "0.1.0",
+  "description": "Core system of Micky personal assistant",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
