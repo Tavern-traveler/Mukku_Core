@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability reporting
+    url: https://github.com/Tavern-traveler/Mukku_Core/security
+    about: Please use GitHub's private vulnerability reporting if it is enabled for this repository. Do not publish exploitable security details in a public issue.
