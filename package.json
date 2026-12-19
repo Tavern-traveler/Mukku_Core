@@ -1,7 +1,7 @@
 {
   "name": "mukku-core",
   "version": "0.1.0",
-  "description": "Core system of Micky personal assistant",
+  "description": "Core of Mikki Khitory, a personal AI assistant",
   "main": "src/index.js",
   "type": "commonjs",
   "scripts": {
