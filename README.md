@@ -1,5 +1,8 @@
 [🇷🇺 Русский](README.md) | [🇬🇧 English](README.en.md)
 
+[![Tests](https://github.com/Tavern-traveler/Mukku_Core/actions/workflows/tests.yml/badge.svg)](https://github.com/Tavern-traveler/Mukku_Core/actions/workflows/tests.yml)
+
+
 # Mukku Core
 
 **Открытая основа для создания персональных ИИ-помощников.**
